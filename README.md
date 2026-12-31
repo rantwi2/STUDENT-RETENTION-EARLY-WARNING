@@ -4,7 +4,7 @@
 An end-to-end analytics project on 4,424 real (anonymised) higher-education students: SQL analysis, a predictive model with a fairness audit,
 a ranked "who to call first" watchlist, and an interactive dashboard.
 
-> **Open the dashboard:** `dashboard/index.html` (self-contained; enable GitHub Pages to share a live link).
+> **Open the dashboard:** `index.html` (self-contained; enable GitHub Pages to share a live link).
 
 ![Semester 1 signal](01_first_semester_signal.png)
 
