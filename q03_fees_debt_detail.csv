@@ -1,0 +1,5 @@
+tuition_status,debt_status,students,dropout_rate_pct
+Fees overdue,Debtor,246,87.4
+Fees overdue,No debt,282,85.8
+Fees up to date,Debtor,257,37.7
+Fees up to date,No debt,3639,23.8

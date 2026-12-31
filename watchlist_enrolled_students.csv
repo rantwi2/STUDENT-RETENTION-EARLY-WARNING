@@ -1,0 +1,795 @@
+student_id,course,age_band,gender,risk,tier,main_flags
+S3078,Informatics Engineering,25-29,Male,0.998,High,Tuition overdue; Has debt; Passed no units in sem 1
+S0855,Informatics Engineering,<=19,Male,0.997,High,Tuition overdue; Has debt; Passed no units in sem 1
+S2240,Veterinary Nursing,25-29,Male,0.996,High,Tuition overdue; Has debt; Passed no units in sem 1
+S0976,Informatics Engineering,<=19,Male,0.994,High,Tuition overdue; Has debt; No scholarship support
+S1862,Informatics Engineering,30+,Male,0.994,High,Passed no units in sem 1; Weak sem-2 results; Mature student (25+)
+S1564,Equinculture,20-24,Female,0.994,High,Tuition overdue; Has debt; Weak sem-2 results
+S0143,Management,20-24,Female,0.993,High,Tuition overdue; Has debt; Passed no units in sem 1
+S2759,Agronomy,20-24,Male,0.993,High,Passed no units in sem 1; Weak sem-2 results
+S2679,Agronomy,25-29,Male,0.991,High,Has debt; Passed no units in sem 1; Weak sem-2 results
+S0065,Communication Design,20-24,Male,0.991,High,Passed no units in sem 1; Weak sem-2 results
+S3500,Agronomy,25-29,Male,0.991,High,Passed no units in sem 1; Weak sem-2 results; Mature student (25+)
+S2845,Management (evening),30+,Female,0.991,High,Passed under half of sem-1 units; Mature student (25+)
+S1714,Veterinary Nursing,20-24,Female,0.991,High,Tuition overdue; Has debt; Weak sem-2 results
+S1988,Management (evening),30+,Female,0.991,High,Passed no units in sem 1; Weak sem-2 results; Mature student (25+)
+S0033,Management,<=19,Male,0.991,High,Tuition overdue; Weak sem-2 results; No scholarship support
+S0929,Veterinary Nursing,25-29,Female,0.99,High,Has debt; Passed no units in sem 1; Weak sem-2 results
+S2795,Management (evening),25-29,Male,0.989,High,Passed no units in sem 1; Weak sem-2 results; Mature student (25+)
+S2361,Informatics Engineering,20-24,Male,0.988,High,Has debt; Passed under half of sem-1 units; Weak sem-2 results
+S2820,Journalism & Communication,<=19,Female,0.987,High,Passed no units in sem 1
+S3336,Journalism & Communication,20-24,Male,0.987,High,Passed no units in sem 1; Weak sem-2 results
+S1243,Informatics Engineering,25-29,Male,0.987,High,Passed under half of sem-1 units; Weak sem-2 results; Mature student (25+)
+S1249,Advertising & Marketing Mgmt,20-24,Female,0.987,High,Has debt; Passed under half of sem-1 units; Weak sem-2 results
+S1754,Informatics Engineering,20-24,Male,0.985,High,Passed no units in sem 1; Weak sem-2 results
+S3926,Management,20-24,Male,0.985,High,Passed under half of sem-1 units; Weak sem-2 results
+S0090,Informatics Engineering,<=19,Male,0.985,High,Has debt; Passed under half of sem-1 units; Weak sem-2 results
+S0527,Informatics Engineering,20-24,Male,0.985,High,Passed under half of sem-1 units
+S2327,Informatics Engineering,<=19,Male,0.984,High,Passed no units in sem 1; Weak sem-2 results
+S0925,Management (evening),30+,Female,0.984,High,Passed under half of sem-1 units; Mature student (25+)
+S0943,Social Service,30+,Female,0.983,High,Passed no units in sem 1; Weak sem-2 results; Mature student (25+)
+S0359,Agronomy,30+,Female,0.983,High,Has debt; Passed no units in sem 1; Weak sem-2 results
+S3721,Agronomy,<=19,Male,0.982,High,Passed under half of sem-1 units; Weak sem-2 results
+S3897,Communication Design,20-24,Male,0.981,High,Passed under half of sem-1 units; Weak sem-2 results
+S1772,Management,20-24,Female,0.981,High,Passed under half of sem-1 units
+S2705,Advertising & Marketing Mgmt,<=19,Male,0.981,High,Passed no units in sem 1; Weak sem-2 results
+S2689,Informatics Engineering,20-24,Male,0.981,High,Has debt; Passed no units in sem 1; Weak sem-2 results
+S1770,Management,30+,Male,0.981,High,Has debt; Passed under half of sem-1 units; Weak sem-2 results
+S2025,Management (evening),30+,Female,0.981,High,Passed under half of sem-1 units; Mature student (25+)
+S2301,Informatics Engineering,20-24,Male,0.98,High,Passed under half of sem-1 units; Weak sem-2 results
+S2146,Equinculture,<=19,Female,0.98,High,Tuition overdue; Has debt; No scholarship support
+S3545,Management (evening),30+,Male,0.979,High,Passed under half of sem-1 units; Mature student (25+)
+S2364,Informatics Engineering,20-24,Male,0.979,High,Passed no units in sem 1; Weak sem-2 results
+S3397,Management,<=19,Female,0.979,High,Passed no units in sem 1
+S3574,Informatics Engineering,<=19,Male,0.979,High,Passed no units in sem 1; Weak sem-2 results
+S0167,Agronomy,30+,Female,0.979,High,Has debt; Passed no units in sem 1; Weak sem-2 results
+S3584,Management,<=19,Male,0.978,High,Tuition overdue; Has debt; No scholarship support
+S0071,Management,<=19,Male,0.978,High,Passed no units in sem 1; Weak sem-2 results
+S3825,Informatics Engineering,<=19,Male,0.978,High,Passed no units in sem 1; Weak sem-2 results
+S2208,Management,20-24,Male,0.977,High,Passed no units in sem 1
+S0442,Equinculture,<=19,Female,0.977,High,Has debt; Passed under half of sem-1 units; No scholarship support
+S0254,Journalism & Communication,<=19,Female,0.977,High,Passed under half of sem-1 units; Weak sem-2 results
+S4312,Informatics Engineering,<=19,Male,0.976,High,Passed no units in sem 1; Weak sem-2 results
+S3342,Advertising & Marketing Mgmt,20-24,Male,0.975,High,Tuition overdue; Has debt; No scholarship support
+S3611,Informatics Engineering,<=19,Male,0.975,High,Passed under half of sem-1 units
+S1558,Management,<=19,Male,0.974,High,Has debt; Passed no units in sem 1; Weak sem-2 results
+S2717,Oral Hygiene,25-29,Female,0.974,High,Passed no units in sem 1; Weak sem-2 results; Mature student (25+)
+S2258,Agronomy,20-24,Male,0.974,High,Passed under half of sem-1 units; Weak sem-2 results
+S1582,Communication Design,<=19,Female,0.974,High,Passed under half of sem-1 units
+S0842,Management,20-24,Male,0.973,High,Tuition overdue; No scholarship support
+S2185,Social Service,<=19,Female,0.973,High,Passed under half of sem-1 units; Weak sem-2 results
+S3329,Informatics Engineering,30+,Male,0.972,High,Has debt; Passed under half of sem-1 units; Weak sem-2 results
+S2107,Communication Design,<=19,Female,0.97,High,Passed under half of sem-1 units
+S2198,Communication Design,<=19,Male,0.969,High,No single red flag
+S1718,Nursing,30+,Male,0.969,High,Passed under half of sem-1 units; Weak sem-2 results; Mature student (25+)
+S0046,Management (evening),20-24,Female,0.968,High,Passed under half of sem-1 units
+S2595,Management,20-24,Female,0.967,High,Passed under half of sem-1 units; Weak sem-2 results
+S4148,Veterinary Nursing,30+,Female,0.966,High,Tuition overdue; Weak sem-2 results; Mature student (25+)
+S3367,Management (evening),25-29,Male,0.965,High,Passed under half of sem-1 units; Mature student (25+)
+S3357,Informatics Engineering,20-24,Male,0.964,High,Passed under half of sem-1 units
+S2726,Equinculture,20-24,Female,0.963,High,Passed under half of sem-1 units; Weak sem-2 results
+S1823,Management,<=19,Female,0.963,High,Passed under half of sem-1 units; Weak sem-2 results
+S3934,Management,<=19,Female,0.962,High,Has debt; Passed under half of sem-1 units; Weak sem-2 results
+S2734,Social Service,<=19,Female,0.962,High,Passed under half of sem-1 units
+S0806,Management,20-24,Female,0.962,High,Has debt; Passed under half of sem-1 units; No scholarship support
+S3516,Journalism & Communication,20-24,Male,0.961,High,Passed under half of sem-1 units
+S0652,Veterinary Nursing,20-24,Female,0.96,High,Tuition overdue; No scholarship support
+S1531,Agronomy,30+,Female,0.958,High,Passed under half of sem-1 units; Mature student (25+)
+S2698,Advertising & Marketing Mgmt,20-24,Male,0.957,High,Tuition overdue; Has debt; No scholarship support
+S0441,Oral Hygiene,<=19,Female,0.956,High,Passed no units in sem 1; Weak sem-2 results
+S4337,Journalism & Communication,20-24,Female,0.956,High,Passed under half of sem-1 units; Weak sem-2 results
+S1103,Basic Education,<=19,Female,0.955,High,No single red flag
+S3413,Management,<=19,Female,0.955,High,Passed under half of sem-1 units; Weak sem-2 results
+S3647,Veterinary Nursing,25-29,Female,0.955,High,Mature student (25+)
+S0764,Management,30+,Male,0.953,High,Has debt; Passed under half of sem-1 units; Weak sem-2 results
+S2197,Management,20-24,Male,0.953,High,Passed under half of sem-1 units
+S4382,Social Service,20-24,Female,0.952,High,Passed no units in sem 1; Weak sem-2 results
+S2783,Journalism & Communication,20-24,Female,0.952,High,Weak sem-2 results
+S2396,Journalism & Communication,20-24,Male,0.95,High,No single red flag
+S2367,Animation & Multimedia Design,20-24,Male,0.95,High,Has debt; No scholarship support
+S2671,Informatics Engineering,<=19,Male,0.949,High,Has debt; No scholarship support
+S3690,Equinculture,30+,Male,0.948,High,Passed under half of sem-1 units; Mature student (25+)
+S2435,Veterinary Nursing,20-24,Male,0.948,High,Passed no units in sem 1
+S4282,Veterinary Nursing,20-24,Male,0.947,High,Weak sem-2 results
+S3591,Management,<=19,Male,0.947,High,Passed no units in sem 1; Weak sem-2 results
+S0698,Tourism,20-24,Male,0.946,High,No single red flag
+S1595,Management,<=19,Male,0.944,High,Passed under half of sem-1 units
+S0559,Tourism,20-24,Male,0.944,High,Has debt; No scholarship support
+S3464,Basic Education,<=19,Female,0.944,High,No single red flag
+S3626,Social Service,20-24,Female,0.943,High,Passed under half of sem-1 units; Weak sem-2 results
+S0368,Veterinary Nursing,<=19,Female,0.943,High,Passed under half of sem-1 units
+S0562,Equinculture,20-24,Male,0.942,High,Passed under half of sem-1 units
+S3344,Informatics Engineering,<=19,Male,0.94,High,Passed under half of sem-1 units; Weak sem-2 results
+S3595,Equinculture,<=19,Male,0.94,High,Passed under half of sem-1 units
+S2588,Management,20-24,Female,0.939,High,Passed under half of sem-1 units; Weak sem-2 results
+S2451,Animation & Multimedia Design,<=19,Male,0.939,High,Tuition overdue; Has debt; Passed no units in sem 1
+S2194,Informatics Engineering,<=19,Male,0.939,High,No single red flag
+S3052,Management,<=19,Female,0.939,High,Passed under half of sem-1 units
+S3524,Advertising & Marketing Mgmt,20-24,Male,0.935,High,Passed under half of sem-1 units
+S2152,Veterinary Nursing,20-24,Female,0.933,High,No single red flag
+S0017,Social Service,<=19,Female,0.933,High,Passed under half of sem-1 units; Weak sem-2 results
+S3968,Nursing,20-24,Female,0.933,High,Passed no units in sem 1; Weak sem-2 results
+S0964,Informatics Engineering,<=19,Male,0.932,High,Passed under half of sem-1 units; Weak sem-2 results
+S0503,Communication Design,<=19,Female,0.932,High,Tuition overdue; No scholarship support
+S0970,Informatics Engineering,20-24,Male,0.931,High,Weak sem-2 results
+S0931,Management,<=19,Female,0.928,High,Passed under half of sem-1 units; Weak sem-2 results
+S4414,Biofuel Production Technologies,25-29,Male,0.925,High,Weak sem-2 results; Mature student (25+)
+S3340,Advertising & Marketing Mgmt,20-24,Male,0.924,High,No single red flag
+S0192,Social Service (evening),20-24,Female,0.923,High,Passed under half of sem-1 units; Weak sem-2 results
+S2109,Veterinary Nursing,<=19,Female,0.923,High,Passed under half of sem-1 units
+S1569,Oral Hygiene,<=19,Female,0.923,High,Has debt; Passed no units in sem 1; Weak sem-2 results
+S0678,Basic Education,<=19,Female,0.921,High,No single red flag
+S1850,Tourism,<=19,Male,0.921,High,No single red flag
+S2564,Social Service,20-24,Female,0.92,High,Passed under half of sem-1 units; Weak sem-2 results
+S0402,Tourism,20-24,Female,0.92,High,No single red flag
+S1706,Informatics Engineering,<=19,Male,0.919,High,Passed under half of sem-1 units
+S2536,Basic Education,<=19,Female,0.918,High,No single red flag
+S4186,Management (evening),20-24,Female,0.918,High,Passed no units in sem 1; Weak sem-2 results
+S2369,Journalism & Communication,25-29,Male,0.918,High,Tuition overdue; Mature student (25+); No scholarship support
+S3195,Management (evening),20-24,Male,0.917,High,Has debt; No scholarship support
+S2674,Management (evening),30+,Male,0.917,High,Mature student (25+)
+S3660,Veterinary Nursing,20-24,Female,0.915,High,Passed under half of sem-1 units
+S1300,Tourism,25-29,Male,0.912,High,Mature student (25+)
+S4082,Veterinary Nursing,20-24,Female,0.912,High,Has debt; Passed under half of sem-1 units; No scholarship support
+S4149,Management,20-24,Female,0.912,High,Passed under half of sem-1 units; Weak sem-2 results
+S1909,Basic Education,<=19,Female,0.911,High,No single red flag
+S0187,Social Service,20-24,Female,0.91,High,Tuition overdue; Has debt; No scholarship support
+S3544,Veterinary Nursing,<=19,Male,0.91,High,Tuition overdue; No scholarship support
+S3385,Veterinary Nursing,<=19,Female,0.909,High,Passed under half of sem-1 units
+S3326,Animation & Multimedia Design,<=19,Male,0.909,High,Weak sem-2 results
+S2592,Basic Education,20-24,Female,0.909,High,Tuition overdue; Has debt; No scholarship support
+S1255,Veterinary Nursing,<=19,Female,0.908,High,Passed no units in sem 1
+S0557,Management,20-24,Male,0.907,High,No single red flag
+S2545,Agronomy,<=19,Female,0.906,High,No single red flag
+S2568,Social Service (evening),25-29,Female,0.903,High,Mature student (25+)
+S3452,Nursing,25-29,Female,0.903,High,Has debt; Mature student (25+); No scholarship support
+S1472,Agronomy,20-24,Male,0.901,High,No single red flag
+S1040,Basic Education,<=19,Female,0.899,High,No single red flag
+S2968,Nursing,<=19,Female,0.899,High,Passed no units in sem 1; Weak sem-2 results
+S2987,Basic Education,20-24,Female,0.896,High,No single red flag
+S0643,Management,<=19,Female,0.895,High,Passed under half of sem-1 units
+S2393,Management,<=19,Male,0.895,High,Passed under half of sem-1 units
+S3597,Agronomy,20-24,Male,0.892,High,No single red flag
+S2111,Veterinary Nursing,<=19,Female,0.891,High,Passed under half of sem-1 units
+S3780,Oral Hygiene,25-29,Female,0.889,High,Passed under half of sem-1 units; Weak sem-2 results; Mature student (25+)
+S1349,Veterinary Nursing,20-24,Female,0.887,High,Tuition overdue; Has debt; No scholarship support
+S4172,Social Service,<=19,Female,0.886,High,Passed no units in sem 1
+S1896,Communication Design,<=19,Female,0.886,High,Passed under half of sem-1 units
+S3156,Management,<=19,Female,0.885,High,Passed under half of sem-1 units
+S1534,Informatics Engineering,30+,Male,0.885,High,Has debt; Mature student (25+); No scholarship support
+S0592,Nursing,<=19,Female,0.883,High,No single red flag
+S1881,Informatics Engineering,30+,Male,0.882,High,Has debt; Mature student (25+); No scholarship support
+S2266,Veterinary Nursing,20-24,Male,0.881,High,Tuition overdue; No scholarship support
+S2590,Basic Education,<=19,Female,0.88,High,No single red flag
+S2555,Informatics Engineering,<=19,Male,0.878,High,Has debt; No scholarship support
+S1437,Informatics Engineering,<=19,Female,0.878,High,Has debt; Passed under half of sem-1 units; Weak sem-2 results
+S3407,Basic Education,<=19,Female,0.877,High,No single red flag
+S3833,Communication Design,30+,Male,0.875,High,Mature student (25+)
+S0701,Veterinary Nursing,20-24,Male,0.875,High,Tuition overdue; No scholarship support
+S2491,Journalism & Communication,20-24,Male,0.872,High,No single red flag
+S0808,Equinculture,20-24,Female,0.872,High,Tuition overdue; Has debt; No scholarship support
+S3561,Nursing,30+,Male,0.87,High,Weak sem-2 results; Mature student (25+)
+S1821,Veterinary Nursing,<=19,Female,0.87,High,Tuition overdue; No scholarship support
+S0153,Basic Education,<=19,Female,0.869,High,No single red flag
+S4173,Management,<=19,Female,0.868,High,Passed under half of sem-1 units; Weak sem-2 results
+S0646,Management,<=19,Female,0.868,High,Passed under half of sem-1 units
+S1885,Nursing,30+,Female,0.866,High,Weak sem-2 results; Mature student (25+)
+S1089,Basic Education,<=19,Female,0.863,High,No single red flag
+S4038,Social Service,20-24,Female,0.863,High,Passed under half of sem-1 units
+S2930,Nursing,<=19,Female,0.863,High,Passed under half of sem-1 units; Weak sem-2 results
+S2235,Tourism,<=19,Male,0.861,High,No single red flag
+S4065,Animation & Multimedia Design,20-24,Female,0.86,High,Has debt; No scholarship support
+S0392,Nursing,25-29,Female,0.86,High,Mature student (25+)
+S2696,Nursing,30+,Male,0.859,High,Has debt; Mature student (25+); No scholarship support
+S1162,Nursing,30+,Female,0.855,High,Mature student (25+)
+S2036,Nursing,20-24,Male,0.852,High,No single red flag
+S2458,Management,25-29,Male,0.843,High,Weak sem-2 results; Mature student (25+)
+S3241,Management (evening),30+,Female,0.835,High,Mature student (25+)
+S0737,Journalism & Communication,30+,Male,0.835,High,Mature student (25+)
+S1977,Nursing,<=19,Female,0.833,High,No single red flag
+S1547,Journalism & Communication,<=19,Female,0.833,High,Tuition overdue; No scholarship support
+S2760,Agronomy,20-24,Male,0.829,High,No single red flag
+S1786,Management,25-29,Male,0.828,High,Mature student (25+)
+S1809,Informatics Engineering,<=19,Male,0.828,High,Tuition overdue
+S2265,Basic Education,30+,Male,0.828,High,Mature student (25+)
+S1681,Informatics Engineering,<=19,Male,0.826,High,Weak sem-2 results
+S3442,Advertising & Marketing Mgmt,<=19,Female,0.821,High,No single red flag
+S4181,Basic Education,<=19,Female,0.821,High,Has debt; No scholarship support
+S3716,Management,20-24,Male,0.819,High,Passed under half of sem-1 units; Weak sem-2 results
+S1969,Basic Education,<=19,Female,0.819,High,Has debt; No scholarship support
+S1334,Social Service,20-24,Female,0.815,High,No single red flag
+S3008,Management,<=19,Female,0.811,High,Passed under half of sem-1 units
+S2413,Management (evening),30+,Female,0.808,High,Mature student (25+)
+S0638,Management (evening),25-29,Female,0.805,High,Mature student (25+)
+S2289,Informatics Engineering,<=19,Male,0.804,High,Weak sem-2 results
+S4193,Basic Education,20-24,Female,0.803,High,No single red flag
+S2599,Veterinary Nursing,20-24,Female,0.8,High,Passed under half of sem-1 units
+S3786,Agronomy,20-24,Male,0.796,High,No single red flag
+S4236,Social Service,20-24,Male,0.796,High,No single red flag
+S1960,Veterinary Nursing,20-24,Female,0.796,High,Tuition overdue; Has debt; No scholarship support
+S0117,Social Service,20-24,Female,0.792,High,Passed under half of sem-1 units
+S2223,Informatics Engineering,<=19,Male,0.791,High,No single red flag
+S2471,Equinculture,<=19,Male,0.791,High,Weak sem-2 results
+S0836,Informatics Engineering,<=19,Male,0.788,High,Weak sem-2 results
+S1962,Nursing,20-24,Female,0.787,High,Passed no units in sem 1; Weak sem-2 results
+S2347,Advertising & Marketing Mgmt,<=19,Male,0.776,High,No single red flag
+S4025,Oral Hygiene,20-24,Female,0.774,High,Passed no units in sem 1; Weak sem-2 results
+S2342,Informatics Engineering,<=19,Male,0.774,High,No single red flag
+S3140,Basic Education,<=19,Female,0.773,High,No single red flag
+S4162,Tourism,<=19,Female,0.772,High,Tuition overdue; No scholarship support
+S2248,Nursing,20-24,Male,0.77,High,Passed no units in sem 1; Weak sem-2 results
+S3895,Nursing,20-24,Female,0.769,High,No single red flag
+S3184,Informatics Engineering,25-29,Male,0.765,High,Mature student (25+)
+S0379,Basic Education,<=19,Female,0.762,High,Tuition overdue
+S4199,Basic Education,20-24,Female,0.758,High,No single red flag
+S1929,Communication Design,<=19,Female,0.756,High,Tuition overdue
+S3193,Management,20-24,Male,0.749,High,No single red flag
+S0506,Nursing,25-29,Female,0.746,High,Weak sem-2 results; Mature student (25+)
+S2069,Basic Education,<=19,Female,0.743,High,No single red flag
+S3074,Informatics Engineering,30+,Male,0.742,High,Mature student (25+)
+S0331,Basic Education,<=19,Female,0.742,High,No single red flag
+S1114,Management (evening),25-29,Female,0.741,High,Mature student (25+)
+S3779,Veterinary Nursing,20-24,Female,0.74,High,Weak sem-2 results
+S2282,Agronomy,20-24,Male,0.738,High,No single red flag
+S0389,Basic Education,20-24,Female,0.738,High,No single red flag
+S2467,Informatics Engineering,<=19,Male,0.736,High,Weak sem-2 results
+S2763,Social Service (evening),25-29,Female,0.734,High,Mature student (25+)
+S0730,Advertising & Marketing Mgmt,<=19,Male,0.733,High,No single red flag
+S1768,Tourism,25-29,Male,0.733,High,Tuition overdue; Mature student (25+); No scholarship support
+S4235,Management,20-24,Male,0.731,High,No single red flag
+S0632,Basic Education,<=19,Female,0.73,High,No single red flag
+S3610,Animation & Multimedia Design,<=19,Male,0.728,High,Has debt; Passed no units in sem 1; No scholarship support
+S2788,Advertising & Marketing Mgmt,<=19,Male,0.728,High,No single red flag
+S3543,Management (evening),30+,Male,0.722,High,Mature student (25+)
+S1795,Nursing,20-24,Female,0.72,High,No single red flag
+S1756,Informatics Engineering,<=19,Male,0.72,High,Tuition overdue
+S1512,Management (evening),30+,Male,0.719,High,Mature student (25+)
+S4232,Management (evening),25-29,Female,0.714,High,Has debt; Mature student (25+); No scholarship support
+S2385,Informatics Engineering,20-24,Male,0.71,High,Weak sem-2 results
+S1065,Basic Education,<=19,Female,0.71,High,Has debt; No scholarship support
+S2512,Nursing,<=19,Female,0.704,High,No single red flag
+S3438,Management (evening),25-29,Female,0.697,High,Mature student (25+)
+S2765,Management (evening),25-29,Female,0.697,High,Mature student (25+)
+S2723,Veterinary Nursing,20-24,Female,0.697,High,No single red flag
+S3160,Communication Design,20-24,Male,0.691,High,Weak sem-2 results
+S4407,Communication Design,20-24,Male,0.69,High,Weak sem-2 results
+S1711,Management (evening),30+,Female,0.688,High,Mature student (25+)
+S0838,Oral Hygiene,20-24,Male,0.688,High,Weak sem-2 results
+S3633,Social Service,20-24,Female,0.685,High,Has debt; Weak sem-2 results; No scholarship support
+S0574,Management,20-24,Male,0.684,High,No single red flag
+S3638,Basic Education,30+,Female,0.684,High,Tuition overdue; Has debt; Mature student (25+)
+S1751,Agronomy,20-24,Male,0.683,High,No single red flag
+S3941,Management,30+,Female,0.679,High,Mature student (25+)
+S3530,Nursing,20-24,Male,0.679,High,No single red flag
+S3285,Management (evening),25-29,Male,0.676,High,Has debt; Mature student (25+); No scholarship support
+S4267,Animation & Multimedia Design,20-24,Male,0.675,High,Passed no units in sem 1
+S1822,Nursing,<=19,Female,0.675,High,No single red flag
+S1897,Veterinary Nursing,20-24,Female,0.674,High,Weak sem-2 results
+S3512,Equinculture,20-24,Male,0.672,High,Weak sem-2 results
+S0110,Basic Education,20-24,Female,0.667,High,Weak sem-2 results
+S4083,Tourism,<=19,Female,0.667,High,No single red flag
+S4276,Informatics Engineering,<=19,Male,0.662,High,No single red flag
+S0494,Veterinary Nursing,20-24,Female,0.659,High,Has debt; No scholarship support
+S2841,Veterinary Nursing,25-29,Female,0.655,High,Weak sem-2 results; Mature student (25+)
+S2833,Agronomy,30+,Female,0.654,High,Tuition overdue; Has debt; Mature student (25+)
+S2729,Veterinary Nursing,25-29,Female,0.653,High,Tuition overdue; Mature student (25+); No scholarship support
+S4374,Social Service,<=19,Female,0.651,High,Passed under half of sem-1 units
+S1149,Basic Education,<=19,Female,0.649,High,No single red flag
+S3313,Communication Design,30+,Female,0.649,High,Has debt; Mature student (25+); No scholarship support
+S3842,Social Service,20-24,Male,0.645,High,No single red flag
+S3608,Animation & Multimedia Design,20-24,Male,0.645,High,Passed no units in sem 1
+S3390,Social Service,20-24,Female,0.644,High,Passed under half of sem-1 units
+S1536,Management (evening),30+,Female,0.644,High,Mature student (25+)
+S2722,Management,<=19,Female,0.642,High,No single red flag
+S1032,Basic Education,<=19,Female,0.641,High,No single red flag
+S3219,Social Service (evening),20-24,Female,0.641,High,No single red flag
+S1708,Management,<=19,Male,0.639,High,No single red flag
+S3936,Tourism,<=19,Female,0.637,High,No single red flag
+S4154,Animation & Multimedia Design,<=19,Female,0.635,High,Has debt; Passed no units in sem 1; No scholarship support
+S2825,Nursing,<=19,Female,0.633,High,No single red flag
+S1090,Animation & Multimedia Design,<=19,Female,0.632,High,Passed no units in sem 1
+S2602,Tourism,20-24,Female,0.632,High,No single red flag
+S4403,Basic Education,<=19,Male,0.628,High,No single red flag
+S2322,Communication Design,30+,Male,0.626,High,Mature student (25+)
+S1838,Nursing,30+,Female,0.626,High,Mature student (25+)
+S3617,Informatics Engineering,<=19,Male,0.626,High,Tuition overdue
+S1468,Informatics Engineering,20-24,Male,0.625,High,No single red flag
+S2556,Informatics Engineering,<=19,Male,0.625,High,Weak sem-2 results
+S2810,Nursing,<=19,Female,0.622,High,No single red flag
+S4171,Basic Education,20-24,Female,0.621,High,No single red flag
+S2873,Management (evening),25-29,Female,0.621,High,Mature student (25+)
+S0852,Basic Education,20-24,Female,0.62,High,No single red flag
+S4144,Oral Hygiene,20-24,Female,0.62,High,No single red flag
+S0428,Management,20-24,Female,0.618,High,Weak sem-2 results
+S0242,Animation & Multimedia Design,20-24,Female,0.618,High,No single red flag
+S0546,Management,20-24,Male,0.617,High,No single red flag
+S2434,Informatics Engineering,<=19,Male,0.616,High,No single red flag
+S2028,Animation & Multimedia Design,<=19,Male,0.612,High,Passed no units in sem 1
+S0171,Veterinary Nursing,25-29,Female,0.611,High,Mature student (25+)
+S2446,Nursing,30+,Male,0.608,High,Mature student (25+)
+S1920,Advertising & Marketing Mgmt,20-24,Female,0.606,High,Has debt; No scholarship support
+S2196,Journalism & Communication,<=19,Male,0.6,High,No single red flag
+S4125,Veterinary Nursing,<=19,Female,0.6,Medium,Passed under half of sem-1 units
+S0363,Management,20-24,Female,0.598,Medium,No single red flag
+S0720,Advertising & Marketing Mgmt,<=19,Male,0.595,Medium,No single red flag
+S3900,Management,30+,Female,0.595,Medium,Mature student (25+)
+S2373,Animation & Multimedia Design,20-24,Male,0.585,Medium,Passed no units in sem 1
+S0383,Social Service,<=19,Female,0.583,Medium,No single red flag
+S0775,Veterinary Nursing,<=19,Female,0.583,Medium,No single red flag
+S4355,Management (evening),30+,Female,0.58,Medium,Mature student (25+)
+S2365,Agronomy,<=19,Male,0.579,Medium,No single red flag
+S3180,Nursing,<=19,Male,0.577,Medium,No single red flag
+S1196,Basic Education,<=19,Female,0.576,Medium,No single red flag
+S4203,Animation & Multimedia Design,20-24,Female,0.576,Medium,Passed no units in sem 1
+S2838,Management,30+,Female,0.574,Medium,Mature student (25+)
+S1774,Agronomy,25-29,Male,0.572,Medium,Mature student (25+)
+S0800,Basic Education,<=19,Female,0.572,Medium,No single red flag
+S0064,Communication Design,<=19,Male,0.571,Medium,Weak sem-2 results
+S1475,Informatics Engineering,20-24,Male,0.57,Medium,Weak sem-2 results
+S3742,Informatics Engineering,25-29,Male,0.569,Medium,Mature student (25+)
+S1463,Advertising & Marketing Mgmt,<=19,Male,0.564,Medium,No single red flag
+S2242,Management (evening),30+,Male,0.562,Medium,Mature student (25+)
+S3086,Management,30+,Female,0.562,Medium,Mature student (25+)
+S2621,Communication Design,25-29,Female,0.555,Medium,Mature student (25+)
+S3120,Veterinary Nursing,20-24,Female,0.552,Medium,No single red flag
+S4321,Management,20-24,Male,0.549,Medium,Has debt; No scholarship support
+S1338,Management,<=19,Female,0.548,Medium,Tuition overdue; Has debt
+S2481,Animation & Multimedia Design,20-24,Male,0.544,Medium,Passed no units in sem 1
+S1153,Management,<=19,Female,0.536,Medium,No single red flag
+S0467,Basic Education,20-24,Female,0.536,Medium,No single red flag
+S3615,Informatics Engineering,20-24,Male,0.524,Medium,Has debt; No scholarship support
+S1784,Management,<=19,Male,0.523,Medium,Has debt; Weak sem-2 results; No scholarship support
+S1660,Animation & Multimedia Design,20-24,Female,0.522,Medium,Passed no units in sem 1
+S2157,Animation & Multimedia Design,<=19,Female,0.518,Medium,Passed no units in sem 1
+S1860,Management (evening),25-29,Male,0.516,Medium,Weak sem-2 results; Mature student (25+)
+S0801,Communication Design,20-24,Female,0.515,Medium,Tuition overdue
+S0495,Basic Education,<=19,Female,0.512,Medium,No single red flag
+S0306,Advertising & Marketing Mgmt,<=19,Female,0.512,Medium,No single red flag
+S0020,Basic Education,<=19,Female,0.511,Medium,No single red flag
+S1327,Veterinary Nursing,20-24,Female,0.511,Medium,Weak sem-2 results
+S0874,Oral Hygiene,20-24,Male,0.51,Medium,No single red flag
+S4344,Nursing,<=19,Female,0.507,Medium,No single red flag
+S1459,Advertising & Marketing Mgmt,<=19,Male,0.506,Medium,Weak sem-2 results
+S1455,Informatics Engineering,20-24,Male,0.502,Medium,No single red flag
+S1291,Informatics Engineering,<=19,Male,0.5,Medium,No single red flag
+S3902,Tourism,20-24,Female,0.495,Medium,No single red flag
+S2658,Basic Education,20-24,Male,0.486,Medium,No single red flag
+S1689,Animation & Multimedia Design,20-24,Male,0.485,Medium,Passed no units in sem 1
+S3159,Tourism,20-24,Male,0.484,Medium,No single red flag
+S2398,Journalism & Communication,<=19,Male,0.484,Medium,No single red flag
+S2304,Informatics Engineering,<=19,Male,0.483,Medium,No single red flag
+S1757,Animation & Multimedia Design,<=19,Male,0.479,Medium,Has debt; No scholarship support
+S1753,Communication Design,20-24,Male,0.476,Medium,No single red flag
+S3938,Tourism,20-24,Female,0.474,Medium,Weak sem-2 results
+S0784,Nursing,<=19,Female,0.466,Medium,No single red flag
+S2647,Communication Design,25-29,Male,0.463,Medium,Mature student (25+)
+S0819,Nursing,20-24,Female,0.461,Medium,Tuition overdue
+S0531,Management,<=19,Male,0.461,Medium,No single red flag
+S3738,Tourism,20-24,Male,0.459,Medium,Weak sem-2 results
+S1603,Tourism,<=19,Male,0.459,Medium,No single red flag
+S3980,Journalism & Communication,30+,Female,0.456,Medium,Mature student (25+)
+S2384,Agronomy,20-24,Male,0.455,Medium,Has debt; No scholarship support
+S2209,Management,20-24,Male,0.453,Medium,No single red flag
+S1104,Management,20-24,Female,0.453,Medium,No single red flag
+S3698,Tourism,<=19,Male,0.452,Medium,Weak sem-2 results
+S0501,Veterinary Nursing,20-24,Female,0.451,Medium,No single red flag
+S1174,Management (evening),20-24,Male,0.449,Medium,No single red flag
+S1325,Management,<=19,Female,0.446,Medium,Weak sem-2 results
+S2120,Animation & Multimedia Design,<=19,Female,0.445,Medium,Passed no units in sem 1
+S0982,Management (evening),30+,Male,0.442,Medium,Mature student (25+)
+S3123,Advertising & Marketing Mgmt,<=19,Female,0.442,Medium,No single red flag
+S1728,Equinculture,20-24,Female,0.442,Medium,No single red flag
+S1429,Social Service,20-24,Female,0.442,Medium,No single red flag
+S1771,Basic Education,20-24,Female,0.439,Medium,No single red flag
+S1336,Basic Education,<=19,Female,0.437,Medium,No single red flag
+S2237,Tourism,<=19,Male,0.434,Medium,Weak sem-2 results
+S3148,Nursing,20-24,Female,0.432,Medium,No single red flag
+S0762,Animation & Multimedia Design,20-24,Male,0.43,Medium,Passed no units in sem 1
+S3228,Veterinary Nursing,20-24,Female,0.43,Medium,No single red flag
+S0547,Informatics Engineering,25-29,Male,0.43,Medium,Weak sem-2 results; Mature student (25+)
+S1682,Journalism & Communication,<=19,Male,0.427,Medium,No single red flag
+S2990,Tourism,<=19,Female,0.426,Medium,No single red flag
+S2922,Social Service (evening),30+,Female,0.424,Medium,Weak sem-2 results; Mature student (25+)
+S1073,Basic Education,<=19,Female,0.423,Medium,No single red flag
+S1775,Tourism,<=19,Male,0.422,Medium,No single red flag
+S3268,Management (evening),30+,Female,0.42,Medium,Mature student (25+)
+S0151,Animation & Multimedia Design,<=19,Female,0.419,Medium,Passed no units in sem 1
+S1330,Veterinary Nursing,<=19,Female,0.419,Medium,No single red flag
+S0345,Management,25-29,Female,0.413,Medium,Weak sem-2 results; Mature student (25+)
+S4336,Management,20-24,Female,0.412,Medium,Weak sem-2 results
+S1588,Informatics Engineering,20-24,Male,0.407,Medium,No single red flag
+S2651,Nursing,20-24,Male,0.406,Medium,No single red flag
+S1562,Equinculture,20-24,Female,0.403,Medium,No single red flag
+S1401,Animation & Multimedia Design,<=19,Female,0.402,Medium,Passed no units in sem 1
+S0118,Management,20-24,Female,0.401,Medium,No single red flag
+S1154,Nursing,<=19,Female,0.4,Medium,No single red flag
+S0325,Veterinary Nursing,<=19,Female,0.397,Medium,No single red flag
+S0329,Basic Education,<=19,Female,0.396,Medium,No single red flag
+S2600,Basic Education,<=19,Female,0.394,Medium,No single red flag
+S2998,Management,20-24,Female,0.393,Medium,No single red flag
+S3232,Management,30+,Female,0.391,Medium,Mature student (25+)
+S1578,Management (evening),25-29,Female,0.39,Medium,Mature student (25+)
+S0984,Management (evening),30+,Male,0.39,Medium,Mature student (25+)
+S2558,Animation & Multimedia Design,<=19,Female,0.39,Medium,Passed no units in sem 1
+S4413,Communication Design,<=19,Male,0.384,Medium,No single red flag
+S1968,Veterinary Nursing,<=19,Female,0.379,Medium,No single red flag
+S4117,Veterinary Nursing,<=19,Female,0.379,Medium,Tuition overdue; No scholarship support
+S2773,Nursing,<=19,Male,0.378,Medium,No single red flag
+S4178,Veterinary Nursing,25-29,Female,0.378,Medium,Has debt; Mature student (25+); No scholarship support
+S1955,Nursing,<=19,Female,0.377,Medium,No single red flag
+S2489,Management,20-24,Male,0.377,Medium,Weak sem-2 results
+S3469,Management (evening),25-29,Female,0.377,Medium,Mature student (25+)
+S4296,Agronomy,25-29,Male,0.376,Medium,Mature student (25+)
+S3925,Animation & Multimedia Design,20-24,Male,0.374,Medium,Has debt; No scholarship support
+S2777,Animation & Multimedia Design,<=19,Female,0.371,Medium,Passed no units in sem 1
+S1894,Animation & Multimedia Design,<=19,Female,0.37,Medium,Passed no units in sem 1
+S3197,Agronomy,20-24,Male,0.37,Medium,No single red flag
+S1844,Management,20-24,Male,0.365,Medium,Has debt; No scholarship support
+S1525,Animation & Multimedia Design,<=19,Male,0.365,Medium,Passed no units in sem 1
+S1269,Management (evening),20-24,Female,0.362,Medium,Has debt; No scholarship support
+S2054,Nursing,<=19,Female,0.361,Medium,No single red flag
+S4133,Veterinary Nursing,20-24,Female,0.361,Medium,No single red flag
+S1828,Veterinary Nursing,20-24,Female,0.358,Medium,Weak sem-2 results
+S2897,Management (evening),30+,Female,0.358,Medium,Mature student (25+)
+S2191,Animation & Multimedia Design,<=19,Male,0.354,Medium,Passed no units in sem 1
+S3212,Animation & Multimedia Design,<=19,Male,0.354,Medium,Passed no units in sem 1
+S1807,Informatics Engineering,<=19,Male,0.35,Medium,No single red flag
+S0060,Animation & Multimedia Design,<=19,Female,0.35,Medium,Passed no units in sem 1
+S4322,Management (evening),25-29,Female,0.347,Medium,Mature student (25+)
+S1279,Social Service (evening),20-24,Male,0.344,Medium,No single red flag
+S3769,Basic Education,20-24,Female,0.343,Medium,No single red flag
+S2243,Informatics Engineering,<=19,Male,0.341,Medium,Weak sem-2 results
+S2676,Tourism,25-29,Male,0.341,Medium,Mature student (25+)
+S1121,Social Service,20-24,Female,0.333,Medium,No single red flag
+S1593,Management,<=19,Male,0.332,Medium,Weak sem-2 results
+S3462,Nursing,30+,Female,0.33,Medium,Mature student (25+)
+S0549,Nursing,<=19,Male,0.33,Medium,No single red flag
+S2213,Informatics Engineering,<=19,Male,0.326,Medium,No single red flag
+S3297,Nursing,<=19,Female,0.326,Medium,No single red flag
+S3789,Agronomy,<=19,Male,0.324,Medium,No single red flag
+S4012,Management,<=19,Female,0.323,Medium,No single red flag
+S1390,Veterinary Nursing,20-24,Male,0.32,Medium,No single red flag
+S3068,Nursing,<=19,Female,0.32,Medium,No single red flag
+S0063,Animation & Multimedia Design,<=19,Male,0.314,Medium,Passed no units in sem 1
+S2584,Management (evening),25-29,Female,0.309,Medium,Mature student (25+)
+S0739,Animation & Multimedia Design,<=19,Male,0.309,Medium,Has debt; No scholarship support
+S1230,Veterinary Nursing,20-24,Female,0.308,Medium,Has debt; No scholarship support
+S4274,Veterinary Nursing,<=19,Male,0.308,Medium,No single red flag
+S4229,Social Service (evening),30+,Female,0.307,Medium,Mature student (25+)
+S1425,Equinculture,<=19,Female,0.306,Medium,No single red flag
+S2587,Management,20-24,Female,0.304,Medium,No single red flag
+S0437,Tourism,20-24,Female,0.304,Medium,No single red flag
+S3479,Social Service,25-29,Male,0.3,Low,Has debt; Weak sem-2 results; Mature student (25+)
+S2939,Management (evening),30+,Female,0.298,Low,Mature student (25+)
+S0909,Social Service,20-24,Female,0.295,Low,No single red flag
+S0112,Management,<=19,Female,0.292,Low,No single red flag
+S1923,Basic Education,<=19,Female,0.291,Low,No single red flag
+S1580,Animation & Multimedia Design,<=19,Male,0.289,Low,Passed no units in sem 1
+S0545,Informatics Engineering,<=19,Male,0.282,Low,No single red flag
+S0511,Communication Design,<=19,Female,0.28,Low,Weak sem-2 results
+S3151,Equinculture,20-24,Female,0.279,Low,Weak sem-2 results
+S1990,Advertising & Marketing Mgmt,<=19,Female,0.279,Low,No single red flag
+S1504,Nursing,30+,Female,0.277,Low,Mature student (25+)
+S3238,Advertising & Marketing Mgmt,20-24,Female,0.276,Low,No single red flag
+S4187,Veterinary Nursing,<=19,Female,0.276,Low,No single red flag
+S1519,Animation & Multimedia Design,20-24,Male,0.275,Low,Passed no units in sem 1
+S2375,Equinculture,20-24,Male,0.274,Low,No single red flag
+S1971,Social Service,20-24,Female,0.27,Low,Has debt; Weak sem-2 results; No scholarship support
+S1742,Tourism,<=19,Male,0.27,Low,Weak sem-2 results
+S2239,Equinculture,20-24,Male,0.27,Low,No single red flag
+S1671,Management (evening),25-29,Female,0.269,Low,Mature student (25+)
+S3405,Management (evening),30+,Female,0.268,Low,Mature student (25+)
+S0070,Tourism,25-29,Male,0.268,Low,Mature student (25+)
+S1414,Journalism & Communication,<=19,Female,0.267,Low,No single red flag
+S2630,Management (evening),25-29,Male,0.267,Low,Mature student (25+)
+S0610,Nursing,<=19,Female,0.266,Low,No single red flag
+S4258,Advertising & Marketing Mgmt,20-24,Female,0.262,Low,No single red flag
+S0403,Journalism & Communication,<=19,Female,0.262,Low,No single red flag
+S0365,Nursing,<=19,Female,0.258,Low,No single red flag
+S3759,Veterinary Nursing,20-24,Female,0.258,Low,No single red flag
+S4089,Management (evening),30+,Female,0.254,Low,Mature student (25+)
+S2106,Nursing,<=19,Female,0.252,Low,Weak sem-2 results
+S2279,Communication Design,<=19,Male,0.251,Low,No single red flag
+S2629,Management,<=19,Male,0.251,Low,No single red flag
+S1083,Communication Design,20-24,Female,0.25,Low,No single red flag
+S1212,Social Service,20-24,Female,0.249,Low,No single red flag
+S4398,Basic Education,20-24,Female,0.248,Low,No single red flag
+S1397,Equinculture,20-24,Female,0.247,Low,No single red flag
+S0662,Nursing,<=19,Female,0.246,Low,No single red flag
+S2516,Informatics Engineering,20-24,Male,0.245,Low,Weak sem-2 results
+S0216,Oral Hygiene,25-29,Female,0.244,Low,Mature student (25+)
+S2953,Advertising & Marketing Mgmt,30+,Female,0.243,Low,Mature student (25+)
+S0176,Advertising & Marketing Mgmt,<=19,Female,0.24,Low,No single red flag
+S2492,Management,<=19,Male,0.237,Low,Weak sem-2 results
+S2869,Management,30+,Female,0.236,Low,Mature student (25+)
+S0089,Management,20-24,Male,0.234,Low,No single red flag
+S4365,Social Service,<=19,Female,0.234,Low,No single red flag
+S0656,Social Service,<=19,Female,0.233,Low,Has debt
+S1271,Journalism & Communication,<=19,Female,0.232,Low,No single red flag
+S0614,Management,20-24,Female,0.23,Low,No single red flag
+S2019,Tourism,20-24,Female,0.229,Low,No single red flag
+S3908,Social Service,20-24,Female,0.228,Low,No single red flag
+S0779,Basic Education,20-24,Female,0.228,Low,No single red flag
+S2340,Informatics Engineering,20-24,Male,0.227,Low,No single red flag
+S4393,Management,<=19,Female,0.226,Low,No single red flag
+S1921,Veterinary Nursing,20-24,Female,0.225,Low,Weak sem-2 results
+S2216,Journalism & Communication,<=19,Male,0.222,Low,No single red flag
+S0031,Agronomy,20-24,Male,0.221,Low,No single red flag
+S3652,Advertising & Marketing Mgmt,20-24,Female,0.221,Low,No single red flag
+S3737,Informatics Engineering,20-24,Male,0.219,Low,No single red flag
+S1507,Management (evening),30+,Female,0.218,Low,Mature student (25+)
+S3811,Nursing,<=19,Female,0.217,Low,No single red flag
+S2101,Journalism & Communication,20-24,Female,0.217,Low,No single red flag
+S0620,Veterinary Nursing,<=19,Female,0.217,Low,No single red flag
+S3702,Management,20-24,Male,0.215,Low,Has debt
+S0548,Advertising & Marketing Mgmt,20-24,Male,0.214,Low,Has debt; Weak sem-2 results; No scholarship support
+S2778,Advertising & Marketing Mgmt,<=19,Female,0.213,Low,No single red flag
+S1606,Agronomy,20-24,Male,0.213,Low,Has debt; No scholarship support
+S2537,Equinculture,<=19,Female,0.212,Low,No single red flag
+S0465,Social Service,20-24,Female,0.21,Low,No single red flag
+S3604,Informatics Engineering,<=19,Male,0.209,Low,No single red flag
+S1348,Nursing,<=19,Female,0.208,Low,No single red flag
+S4134,Tourism,<=19,Female,0.204,Low,No single red flag
+S1317,Veterinary Nursing,<=19,Female,0.203,Low,No single red flag
+S2303,Management,20-24,Male,0.203,Low,Has debt; Weak sem-2 results
+S1738,Nursing,<=19,Male,0.202,Low,No single red flag
+S0391,Veterinary Nursing,20-24,Female,0.201,Low,Weak sem-2 results
+S1499,Agronomy,25-29,Male,0.2,Low,Mature student (25+)
+S3557,Tourism,25-29,Male,0.198,Low,Mature student (25+)
+S2374,Advertising & Marketing Mgmt,20-24,Male,0.198,Low,No single red flag
+S1147,Animation & Multimedia Design,<=19,Female,0.197,Low,Passed no units in sem 1
+S4145,Oral Hygiene,20-24,Female,0.194,Low,No single red flag
+S3330,Management,20-24,Male,0.194,Low,No single red flag
+S1145,Management,20-24,Female,0.193,Low,No single red flag
+S0382,Nursing,20-24,Female,0.192,Low,No single red flag
+S2878,Social Service (evening),30+,Female,0.191,Low,Mature student (25+)
+S4286,Management,20-24,Male,0.188,Low,No single red flag
+S2973,Veterinary Nursing,<=19,Female,0.188,Low,No single red flag
+S0594,Advertising & Marketing Mgmt,20-24,Female,0.187,Low,No single red flag
+S2775,Nursing,<=19,Female,0.186,Low,No single red flag
+S3379,Management,<=19,Female,0.185,Low,No single red flag
+S0767,Equinculture,20-24,Female,0.185,Low,No single red flag
+S3092,Basic Education,20-24,Female,0.183,Low,No single red flag
+S2834,Advertising & Marketing Mgmt,20-24,Female,0.181,Low,Weak sem-2 results
+S0128,Basic Education,<=19,Female,0.177,Low,No single red flag
+S4270,Communication Design,<=19,Male,0.176,Low,Weak sem-2 results
+S3555,Advertising & Marketing Mgmt,<=19,Male,0.176,Low,Has debt; No scholarship support
+S3682,Management,25-29,Male,0.174,Low,Mature student (25+)
+S2901,Management (evening),30+,Female,0.171,Low,Mature student (25+)
+S3360,Management,20-24,Female,0.171,Low,No single red flag
+S0139,Nursing,20-24,Female,0.164,Low,No single red flag
+S2552,Communication Design,20-24,Female,0.164,Low,No single red flag
+S1113,Nursing,20-24,Female,0.164,Low,No single red flag
+S4192,Veterinary Nursing,20-24,Female,0.164,Low,No single red flag
+S3134,Nursing,20-24,Female,0.162,Low,No single red flag
+S1471,Management,<=19,Male,0.162,Low,No single red flag
+S0998,Veterinary Nursing,20-24,Female,0.162,Low,Weak sem-2 results
+S2687,Management,20-24,Male,0.16,Low,No single red flag
+S2141,Nursing,<=19,Female,0.16,Low,No single red flag
+S4392,Nursing,30+,Female,0.16,Low,Mature student (25+)
+S3509,Management,<=19,Male,0.159,Low,No single red flag
+S3784,Nursing,<=19,Female,0.158,Low,No single red flag
+S3042,Nursing,<=19,Female,0.155,Low,No single red flag
+S2686,Informatics Engineering,20-24,Male,0.154,Low,No single red flag
+S1408,Journalism & Communication,<=19,Female,0.154,Low,No single red flag
+S1458,Nursing,<=19,Male,0.152,Low,No single red flag
+S1208,Agronomy,30+,Female,0.152,Low,Has debt; Mature student (25+); No scholarship support
+S3295,Nursing,20-24,Female,0.149,Low,No single red flag
+S1734,Social Service (evening),30+,Male,0.148,Low,Mature student (25+)
+S0241,Nursing,<=19,Female,0.148,Low,No single red flag
+S0935,Nursing,30+,Female,0.147,Low,Mature student (25+)
+S3047,Veterinary Nursing,<=19,Female,0.145,Low,No single red flag
+S2876,Management,30+,Female,0.144,Low,Mature student (25+)
+S3832,Advertising & Marketing Mgmt,<=19,Male,0.143,Low,No single red flag
+S2371,Agronomy,20-24,Male,0.143,Low,No single red flag
+S0928,Social Service (evening),30+,Female,0.142,Low,Has debt; Mature student (25+); No scholarship support
+S0022,Oral Hygiene,20-24,Female,0.142,Low,No single red flag
+S0053,Journalism & Communication,20-24,Female,0.141,Low,No single red flag
+S0380,Veterinary Nursing,20-24,Female,0.14,Low,Weak sem-2 results
+S0642,Management,<=19,Female,0.14,Low,Weak sem-2 results
+S1602,Advertising & Marketing Mgmt,20-24,Male,0.139,Low,No single red flag
+S2387,Journalism & Communication,20-24,Male,0.139,Low,No single red flag
+S0030,Nursing,<=19,Male,0.138,Low,No single red flag
+S3911,Journalism & Communication,20-24,Female,0.136,Low,No single red flag
+S1612,Veterinary Nursing,<=19,Male,0.136,Low,No single red flag
+S3427,Management,20-24,Female,0.136,Low,Weak sem-2 results
+S0595,Agronomy,20-24,Female,0.135,Low,Has debt; No scholarship support
+S3114,Advertising & Marketing Mgmt,<=19,Female,0.134,Low,No single red flag
+S3930,Agronomy,20-24,Female,0.133,Low,No single red flag
+S1781,Advertising & Marketing Mgmt,20-24,Male,0.132,Low,No single red flag
+S3441,Oral Hygiene,<=19,Female,0.132,Low,No single red flag
+S2860,Social Service (evening),30+,Female,0.131,Low,Mature student (25+)
+S0833,Equinculture,20-24,Female,0.131,Low,Has debt; Weak sem-2 results; No scholarship support
+S0347,Social Service,30+,Female,0.13,Low,Mature student (25+)
+S3149,Management,20-24,Female,0.13,Low,No single red flag
+S3416,Nursing,20-24,Female,0.129,Low,No single red flag
+S3155,Nursing,<=19,Female,0.126,Low,No single red flag
+S4054,Communication Design,<=19,Female,0.126,Low,No single red flag
+S0293,Agronomy,20-24,Female,0.126,Low,No single red flag
+S1133,Management,<=19,Female,0.125,Low,No single red flag
+S2824,Advertising & Marketing Mgmt,<=19,Female,0.124,Low,No single red flag
+S0766,Management,20-24,Male,0.124,Low,No single red flag
+S1816,Agronomy,20-24,Male,0.124,Low,Has debt; No scholarship support
+S3027,Journalism & Communication,<=19,Female,0.123,Low,No single red flag
+S1596,Advertising & Marketing Mgmt,<=19,Male,0.122,Low,No single red flag
+S2669,Nursing,30+,Male,0.122,Low,Mature student (25+)
+S0578,Management (evening),25-29,Female,0.122,Low,Mature student (25+)
+S1597,Nursing,20-24,Male,0.121,Low,No single red flag
+S4104,Management,<=19,Female,0.12,Low,No single red flag
+S0773,Nursing,<=19,Female,0.12,Low,No single red flag
+S2762,Social Service (evening),30+,Female,0.119,Low,Mature student (25+)
+S1957,Social Service,<=19,Female,0.118,Low,Weak sem-2 results
+S2569,Management,30+,Female,0.118,Low,Has debt; Mature student (25+); No scholarship support
+S0401,Communication Design,<=19,Female,0.118,Low,No single red flag
+S3919,Advertising & Marketing Mgmt,20-24,Female,0.116,Low,No single red flag
+S0507,Biofuel Production Technologies,25-29,Female,0.116,Low,Mature student (25+)
+S4244,Communication Design,<=19,Female,0.116,Low,No single red flag
+S0320,Nursing,20-24,Female,0.116,Low,No single red flag
+S1377,Management,<=19,Male,0.116,Low,No single red flag
+S3203,Journalism & Communication,20-24,Male,0.116,Low,No single red flag
+S1993,Social Service (evening),25-29,Female,0.116,Low,Has debt; Mature student (25+); No scholarship support
+S0810,Communication Design,20-24,Female,0.115,Low,No single red flag
+S2534,Equinculture,<=19,Female,0.113,Low,No single red flag
+S3274,Nursing,25-29,Female,0.112,Low,Mature student (25+)
+S3395,Management,<=19,Female,0.111,Low,No single red flag
+S0116,Nursing,20-24,Female,0.111,Low,No single red flag
+S0084,Tourism,<=19,Male,0.109,Low,No single red flag
+S4370,Nursing,<=19,Male,0.109,Low,No single red flag
+S0657,Social Service,<=19,Female,0.109,Low,Has debt; Weak sem-2 results; No scholarship support
+S0026,Social Service,<=19,Female,0.108,Low,Has debt
+S0899,Tourism,20-24,Female,0.108,Low,No single red flag
+S1653,Management (evening),25-29,Female,0.108,Low,Mature student (25+)
+S3744,Veterinary Nursing,25-29,Female,0.108,Low,Mature student (25+)
+S1505,Nursing,25-29,Female,0.107,Low,Mature student (25+)
+S3701,Communication Design,<=19,Male,0.107,Low,No single red flag
+S0722,Tourism,20-24,Male,0.107,Low,No single red flag
+S1465,Tourism,20-24,Male,0.106,Low,No single red flag
+S4285,Oral Hygiene,20-24,Male,0.106,Low,No single red flag
+S0341,Veterinary Nursing,<=19,Female,0.106,Low,No single red flag
+S1488,Advertising & Marketing Mgmt,25-29,Female,0.106,Low,Mature student (25+)
+S0719,Management (evening),30+,Male,0.105,Low,Mature student (25+)
+S1428,Tourism,<=19,Female,0.104,Low,Weak sem-2 results
+S2206,Informatics Engineering,20-24,Male,0.104,Low,No single red flag
+S4127,Veterinary Nursing,<=19,Female,0.103,Low,No single red flag
+S1587,Management,<=19,Female,0.101,Low,No single red flag
+S0816,Management,20-24,Female,0.1,Low,No single red flag
+S1337,Nursing,25-29,Female,0.099,Low,Mature student (25+)
+S3821,Agronomy,20-24,Male,0.099,Low,Weak sem-2 results
+S2882,Social Service,20-24,Female,0.097,Low,No single red flag
+S2131,Veterinary Nursing,<=19,Female,0.097,Low,No single red flag
+S3525,Management (evening),30+,Male,0.096,Low,Mature student (25+)
+S2747,Nursing,20-24,Male,0.096,Low,Has debt; No scholarship support
+S0372,Management (evening),30+,Female,0.095,Low,Mature student (25+)
+S4339,Advertising & Marketing Mgmt,<=19,Female,0.095,Low,No single red flag
+S1694,Management,<=19,Male,0.094,Low,No single red flag
+S4073,Social Service,30+,Female,0.093,Low,Mature student (25+)
+S0251,Communication Design,<=19,Female,0.092,Low,No single red flag
+S3109,Journalism & Communication,<=19,Female,0.092,Low,No single red flag
+S0938,Management (evening),30+,Female,0.092,Low,Mature student (25+)
+S2710,Oral Hygiene,25-29,Female,0.092,Low,Mature student (25+)
+S0376,Social Service (evening),30+,Female,0.092,Low,Has debt; Mature student (25+); No scholarship support
+S3283,Management,30+,Female,0.091,Low,Mature student (25+)
+S1322,Basic Education,20-24,Female,0.09,Low,No single red flag
+S2261,Advertising & Marketing Mgmt,<=19,Male,0.09,Low,No single red flag
+S2285,Communication Design,20-24,Male,0.089,Low,No single red flag
+S4101,Oral Hygiene,20-24,Female,0.089,Low,No single red flag
+S2442,Social Service (evening),30+,Male,0.089,Low,Mature student (25+)
+S3076,Advertising & Marketing Mgmt,20-24,Male,0.089,Low,No single red flag
+S1433,Tourism,<=19,Female,0.088,Low,No single red flag
+S3071,Advertising & Marketing Mgmt,20-24,Male,0.087,Low,No single red flag
+S3891,Basic Education,20-24,Female,0.087,Low,Has debt; No scholarship support
+S1315,Advertising & Marketing Mgmt,<=19,Female,0.087,Low,No single red flag
+S0997,Nursing,20-24,Female,0.087,Low,No single red flag
+S2302,Communication Design,<=19,Male,0.087,Low,No single red flag
+S3666,Agronomy,30+,Male,0.084,Low,Mature student (25+)
+S1119,Oral Hygiene,25-29,Female,0.084,Low,Mature student (25+)
+S0096,Informatics Engineering,<=19,Male,0.084,Low,No single red flag
+S0484,Veterinary Nursing,20-24,Female,0.083,Low,Weak sem-2 results
+S3841,Tourism,<=19,Male,0.082,Low,No single red flag
+S1565,Veterinary Nursing,20-24,Female,0.082,Low,No single red flag
+S3654,Veterinary Nursing,20-24,Female,0.082,Low,No single red flag
+S3417,Journalism & Communication,<=19,Female,0.08,Low,No single red flag
+S2832,Management,<=19,Female,0.078,Low,No single red flag
+S0693,Tourism,20-24,Male,0.078,Low,No single red flag
+S3451,Management (evening),20-24,Female,0.077,Low,No single red flag
+S1287,Communication Design,20-24,Male,0.077,Low,No single red flag
+S0542,Management,20-24,Male,0.076,Low,Weak sem-2 results
+S3135,Nursing,<=19,Female,0.075,Low,No single red flag
+S4275,Tourism,25-29,Male,0.075,Low,Mature student (25+)
+S3903,Management,30+,Female,0.075,Low,Mature student (25+)
+S3314,Tourism,20-24,Male,0.074,Low,No single red flag
+S3411,Advertising & Marketing Mgmt,<=19,Female,0.073,Low,No single red flag
+S3628,Journalism & Communication,<=19,Female,0.072,Low,No single red flag
+S0450,Tourism,20-24,Female,0.071,Low,No single red flag
+S1156,Management,<=19,Female,0.07,Low,No single red flag
+S3816,Nursing,<=19,Female,0.069,Low,No single red flag
+S1457,Management,20-24,Male,0.068,Low,No single red flag
+S3351,Social Service (evening),25-29,Male,0.068,Low,Mature student (25+)
+S0849,Veterinary Nursing,<=19,Female,0.067,Low,No single red flag
+S0099,Veterinary Nursing,<=19,Female,0.067,Low,No single red flag
+S1609,Journalism & Communication,<=19,Male,0.067,Low,No single red flag
+S4026,Management (evening),30+,Female,0.066,Low,Mature student (25+)
+S1356,Veterinary Nursing,20-24,Female,0.066,Low,No single red flag
+S2058,Veterinary Nursing,20-24,Female,0.066,Low,Weak sem-2 results
+S2468,Agronomy,20-24,Male,0.065,Low,No single red flag
+S2247,Nursing,<=19,Male,0.065,Low,No single red flag
+S1666,Journalism & Communication,<=19,Female,0.065,Low,No single red flag
+S3467,Management,20-24,Female,0.065,Low,No single red flag
+S2942,Oral Hygiene,25-29,Female,0.064,Low,Mature student (25+)
+S2818,Management,<=19,Female,0.063,Low,No single red flag
+S2478,Tourism,20-24,Male,0.062,Low,No single red flag
+S3592,Nursing,<=19,Male,0.062,Low,No single red flag
+S2306,Communication Design,20-24,Male,0.062,Low,No single red flag
+S3402,Advertising & Marketing Mgmt,20-24,Female,0.061,Low,No single red flag
+S0350,Social Service (evening),20-24,Female,0.061,Low,No single red flag
+S0182,Management (evening),25-29,Female,0.061,Low,Mature student (25+)
+S1187,Nursing,30+,Female,0.06,Low,Mature student (25+)
+S4066,Social Service (evening),20-24,Female,0.059,Low,No single red flag
+S1142,Management,<=19,Female,0.059,Low,No single red flag
+S1979,Veterinary Nursing,20-24,Female,0.057,Low,No single red flag
+S2635,Advertising & Marketing Mgmt,20-24,Male,0.057,Low,No single red flag
+S2187,Communication Design,<=19,Female,0.056,Low,No single red flag
+S1435,Nursing,<=19,Female,0.055,Low,No single red flag
+S3551,Nursing,20-24,Male,0.054,Low,No single red flag
+S0583,Advertising & Marketing Mgmt,<=19,Female,0.053,Low,No single red flag
+S4116,Communication Design,20-24,Female,0.052,Low,No single red flag
+S4080,Advertising & Marketing Mgmt,<=19,Female,0.051,Low,No single red flag
+S3888,Social Service,<=19,Female,0.051,Low,No single red flag
+S4058,Agronomy,20-24,Female,0.05,Low,No single red flag
+S0052,Nursing,<=19,Female,0.05,Low,No single red flag
+S4219,Journalism & Communication,<=19,Female,0.049,Low,No single red flag
+S1561,Biofuel Production Technologies,20-24,Male,0.049,Low,No single red flag
+S0817,Communication Design,20-24,Female,0.049,Low,No single red flag
+S2559,Management,<=19,Female,0.047,Low,Weak sem-2 results
+S0200,Nursing,30+,Female,0.046,Low,Mature student (25+)
+S0404,Tourism,<=19,Female,0.046,Low,No single red flag
+S0028,Veterinary Nursing,<=19,Female,0.046,Low,No single red flag
+S2784,Social Service,20-24,Female,0.046,Low,No single red flag
+S2808,Advertising & Marketing Mgmt,<=19,Female,0.046,Low,No single red flag
+S1634,Social Service (evening),30+,Male,0.045,Low,Mature student (25+)
+S4088,Nursing,25-29,Female,0.045,Low,Mature student (25+)
+S2829,Communication Design,<=19,Female,0.045,Low,No single red flag
+S2324,Nursing,25-29,Male,0.044,Low,Mature student (25+)
+S3127,Social Service,20-24,Female,0.044,Low,No single red flag
+S0647,Social Service,20-24,Female,0.044,Low,Weak sem-2 results
+S3175,Social Service,<=19,Female,0.044,Low,No single red flag
+S0258,Communication Design,<=19,Female,0.044,Low,No single red flag
+S1215,Nursing,<=19,Female,0.043,Low,No single red flag
+S1422,Management,<=19,Female,0.042,Low,No single red flag
+S3001,Nursing,20-24,Female,0.042,Low,No single red flag
+S0455,Management,<=19,Female,0.042,Low,No single red flag
+S1830,Management,<=19,Female,0.041,Low,No single red flag
+S0330,Veterinary Nursing,<=19,Female,0.041,Low,No single red flag
+S3892,Advertising & Marketing Mgmt,<=19,Female,0.038,Low,No single red flag
+S3532,Agronomy,20-24,Male,0.037,Low,No single red flag
+S3099,Social Service,<=19,Female,0.036,Low,No single red flag
+S2092,Veterinary Nursing,20-24,Female,0.036,Low,No single red flag
+S3470,Nursing,<=19,Female,0.035,Low,No single red flag
+S4167,Management (evening),20-24,Female,0.034,Low,No single red flag
+S4044,Nursing,<=19,Female,0.034,Low,No single red flag
+S1185,Nursing,<=19,Female,0.033,Low,No single red flag
+S4238,Nursing,20-24,Male,0.033,Low,No single red flag
+S1036,Communication Design,<=19,Female,0.03,Low,No single red flag
+S0287,Communication Design,<=19,Female,0.029,Low,No single red flag
+S3294,Nursing,<=19,Female,0.029,Low,No single red flag
+S0939,Journalism & Communication,<=19,Female,0.029,Low,No single red flag
+S2628,Nursing,<=19,Male,0.028,Low,No single red flag
+S2916,Social Service (evening),30+,Female,0.026,Low,Mature student (25+)
+S2454,Animation & Multimedia Design,20-24,Male,0.026,Low,No single red flag
+S1658,Veterinary Nursing,20-24,Female,0.025,Low,Weak sem-2 results
+S3887,Tourism,20-24,Female,0.025,Low,No single red flag
+S1355,Social Service,20-24,Female,0.025,Low,No single red flag
+S4126,Nursing,20-24,Female,0.025,Low,No single red flag
+S0480,Social Service,20-24,Female,0.024,Low,No single red flag
+S3559,Communication Design,<=19,Male,0.023,Low,No single red flag
+S3061,Journalism & Communication,<=19,Female,0.022,Low,No single red flag
+S0823,Veterinary Nursing,20-24,Female,0.022,Low,No single red flag
+S4032,Animation & Multimedia Design,<=19,Male,0.021,Low,No single red flag
+S1571,Social Service (evening),30+,Female,0.021,Low,Mature student (25+)
+S0644,Nursing,<=19,Female,0.021,Low,No single red flag
+S4157,Nursing,<=19,Female,0.02,Low,No single red flag
+S2733,Nursing,20-24,Female,0.019,Low,No single red flag
+S1651,Nursing,<=19,Female,0.018,Low,No single red flag
+S2420,Agronomy,20-24,Male,0.017,Low,No single red flag
+S3369,Nursing,<=19,Female,0.014,Low,No single red flag
+S0279,Nursing,<=19,Female,0.013,Low,No single red flag

@@ -1,0 +1,5 @@
+stage,variant,roc_auc,pr_auc
+A. At enrolment,All variables,0.857,0.822
+A. At enrolment,Without fee / debt variables,0.814,0.737
+B. End of 1st semester,All variables,0.938,0.934
+B. End of 1st semester,Without fee / debt variables,0.926,0.918

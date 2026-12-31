@@ -1,0 +1,31 @@
+feature,auc_drop,sd
+1st sem approval rate,0.1581,0.0089
+Tuition up to date,0.0232,0.0025
+Course,0.0122,0.0021
+1st sem enrolled units,0.0056,0.0013
+1st sem credited units,0.0054,0.0012
+Scholarship holder,0.005,0.0016
+1st sem average grade,0.0044,0.0019
+Mother's occupation,0.0029,0.0007
+Debtor,0.0028,0.0009
+Gender,0.0023,0.0008
+1st sem approved units,0.0019,0.0021
+Age at enrolment,0.0016,0.0017
+Father's occupation,0.0015,0.001
+Mother's qualification,0.0008,0.0006
+1st sem evaluation rate,0.0008,0.0009
+Application mode,0.0005,0.0006
+Inflation rate,0.0004,0.0005
+1st sem units not evaluated,0.0002,0.0002
+Application order,0.0,0.0003
+Daytime/evening,0.0,0.0001
+International,0.0,0.0
+Special needs,0.0,0.0
+GDP,-0.0,0.0009
+1st sem evaluations,-0.0001,0.0004
+Nationality,-0.0002,0.0
+Previous qualification,-0.0002,0.0002
+Marital status,-0.0004,0.0003
+Unemployment rate,-0.0005,0.001
+Father's qualification,-0.0006,0.0006
+Displaced person,-0.0008,0.001

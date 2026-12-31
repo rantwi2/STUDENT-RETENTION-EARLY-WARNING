@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Retention Early-Warning Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{--navy:#12355B;--teal:#1B998B;--orange:#E4572E;--grey:#8A94A0;--bg:#F5F7FA;--card:#fff;--line:#E3E8EE;--ink:#1c2733}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--navy);color:#fff;padding:28px 16px 22px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header h1{margin:0 0 6px;font-size:clamp(22px,3.2vw,32px)}
+header p{margin:0;opacity:.85;max-width:820px}
+.filters{display:flex;flex-wrap:wrap;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:-18px 0 18px;box-shadow:0 2px 8px rgba(18,53,91,.08)}
+.filters label{display:flex;flex-direction:column;font-size:12px;color:var(--grey);gap:3px;flex:1 1 150px}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;font-size:14px;background:#fff;color:var(--ink)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi .v{font-size:30px;font-weight:700;color:var(--navy)}.kpi .l{font-size:12px;color:var(--grey);text-transform:uppercase;letter-spacing:.04em}
+.kpi .d{font-size:12px;margin-top:2px}.up{color:var(--orange)}.down{color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px;margin-bottom:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{margin:0 0 2px;font-size:16px;color:var(--navy)}.card .sub{font-size:12.5px;color:var(--grey);margin:0 0 10px}
+.chart{position:relative;height:260px}.tall{height:420px}.wide{grid-column:1/-1}
+h2{color:var(--navy);margin:26px 0 10px;font-size:20px}
+.insights{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-bottom:8px}
+.ins{background:var(--card);border-left:5px solid var(--teal);border-radius:8px;padding:12px 14px;border:1px solid var(--line);border-left:5px solid var(--teal)}
+.ins b{color:var(--navy)}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:7px 8px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--grey);font-weight:600;font-size:12px;text-transform:uppercase}
+.pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;color:#fff}
+.High{background:var(--orange)}.Medium{background:#E9A23B}.Low{background:var(--teal)}
+.bar{height:8px;border-radius:4px;background:var(--line);min-width:70px}.bar i{display:block;height:8px;border-radius:4px;background:var(--orange)}
+.note{font-size:12.5px;color:#5b6773;background:#fff;border:1px dashed var(--line);border-radius:10px;padding:12px 14px;margin:8px 0 28px}
+footer{padding:18px 0 40px;color:var(--grey);font-size:12.5px}
+.scroll{overflow-x:auto}
+@media(max-width:520px){.kpi .v{font-size:24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Student Retention Early-Warning Dashboard</h1>
+<p>Who is likely to drop out, how early can we tell, and who should support teams contact first? Analysis of 4,424 higher-education students (real, anonymised data). Built by Richmond Antwi.</p>
+</div></header>
+<main class="wrap">
+<div class="filters" id="filters">
+ <label>Programme<select id="fCourse"></select></label>
+ <label>Gender<select id="fGender"><option value="-1">All</option><option value="0">Female</option><option value="1">Male</option></select></label>
+ <label>Scholarship<select id="fSch"><option value="-1">All</option><option value="1">Scholarship holder</option><option value="0">No scholarship</option></select></label>
+ <label>Age band<select id="fAge"></select></label>
+ <label>Attendance<select id="fAtt"><option value="-1">All</option><option value="0">Daytime</option><option value="1">Evening</option></select></label>
+</div>
+<div class="kpis" id="kpis"></div>
+
+<div class="grid">
+ <div class="card"><h3>Semester-1 results: the earliest warning</h3><p class="sub">Dropout rate by share of first-semester units passed</p><div class="chart"><canvas id="c1"></canvas></div></div>
+ <div class="card"><h3>Money matters, scholarships help</h3><p class="sub">Dropout rate by financial status and scholarship</p><div class="chart"><canvas id="c2"></canvas></div></div>
+ <div class="card"><h3>Mature students are more at risk</h3><p class="sub">Dropout rate by age at enrolment</p><div class="chart"><canvas id="c3"></canvas></div></div>
+ <div class="card wide"><h3>Dropout by programme</h3><p class="sub">Responds to the gender, scholarship, age and attendance filters</p><div class="chart tall"><canvas id="c4"></canvas></div></div>
+</div>
+
+<h2>What the data says</h2>
+<div class="insights" id="insights"></div>
+
+<h2>From insight to action: the early-warning model</h2>
+<div class="grid">
+ <div class="card"><h3>How early can we see it coming?</h3><p class="sub">ROC-AUC by information available (5-fold cross-validation)</p><div class="chart"><canvas id="c5"></canvas></div></div>
+ <div class="card"><h3>If support capacity is limited</h3><p class="sub">Share of all dropouts caught when the highest-risk students are contacted first</p><div class="chart"><canvas id="c6"></canvas></div></div>
+</div>
+
+<div class="grid">
+ <div class="card"><h3>Fairness audit</h3><p class="sub">Operating point: top 35% highest-risk students are flagged</p>
+ <div class="scroll"><table id="fair"></table></div></div>
+ <div class="card"><h3>Priority watchlist: students still enrolled</h3><p class="sub">Top 25 of 794. IDs are anonymised; <span id="tiers"></span></p>
+ <div class="scroll"><table id="watch"></table></div></div>
+</div>
+
+<div class="note"><b>How to read this.</b> Dropout rate = dropouts / all students in the group (students still enrolled have not left). The model is trained on students whose outcome is known (graduated or dropped out, n = 3,630) and scored on those still enrolled. Fee status may be recorded after a student leaves, so the model was re-tested without it: accuracy at the end of semester 1 stays high (see the notes in the repository). Associations are not proof of cause. Use risk scores to offer support, never to exclude anyone.</div>
+</main>
+<footer><div class="wrap">Data: Realinho et al. (2021), <i>Predict Students' Dropout and Academic Success</i>, UCI Machine Learning Repository, CC BY 4.0. Analysis, SQL, model and dashboard: Richmond Antwi.</div></footer>
+
+<script>
+const D = /*__DATA__*/null;
+const C={navy:'#12355B',teal:'#1B998B',orange:'#E4572E',grey:'#8A94A0'};
+const R = D.rec; // [course,gender,sch,age,att,s1,fin,outcome(0 drop,1 enr,2 grad)]
+const $=id=>document.getElementById(id);
+const fill=(id,items)=>{$(id).innerHTML='<option value="-1">All</option>'+items.map((t,i)=>`<option value="${i}">${t}</option>`).join('')};
+fill('fCourse',D.courses); fill('fAge',D.age);
+const pct=(a,b)=>b?100*a/b:0, fmt=v=>v.toFixed(1)+'%';
+function view(skip){const f={c:+$('fCourse').value,g:+$('fGender').value,s:+$('fSch').value,a:+$('fAge').value,t:+$('fAtt').value};
+ return R.filter(r=>(skip==='c'||f.c<0||r[0]===f.c)&&(f.g<0||r[1]===f.g)&&(f.s<0||r[2]===f.s)&&(f.a<0||r[3]===f.a)&&(f.t<0||r[4]===f.t))}
+const rate=a=>pct(a.filter(r=>r[7]===0).length,a.length);
+const overall=rate(R);
+Chart.defaults.font.family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif';Chart.defaults.color='#4a5663';
+const opt=(extra={})=>Object.assign({responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>' '+c.formattedValue+'%'}}},scales:{y:{beginAtZero:true,max:100,title:{display:true,text:'Dropout rate (%)'},grid:{color:'#EEF1F5'}},x:{grid:{display:false}}}},extra);
+const mk=(id,cfg)=>new Chart($(id),cfg);
+const col=v=>v>overall?C.orange:C.teal;
+const c1=mk('c1',{type:'bar',data:{labels:D.s1,datasets:[{data:[],backgroundColor:[]}]},options:opt({scales:{y:{beginAtZero:true,max:100,title:{display:true,text:'Dropout rate (%)'},grid:{color:'#EEF1F5'}},x:{grid:{display:false},ticks:{maxRotation:0,autoSkip:false,font:{size:11}}}}})});
+const c2=mk('c2',{type:'bar',data:{labels:['Fees in order','Financial strain'],datasets:[{label:'No scholarship',data:[],backgroundColor:C.orange},{label:'Scholarship',data:[],backgroundColor:C.teal}]},options:opt({plugins:{legend:{display:true},tooltip:{callbacks:{label:c=>' '+c.dataset.label+': '+c.formattedValue+'%'}}}})});
+const c3=mk('c3',{type:'bar',data:{labels:D.age,datasets:[{data:[],backgroundColor:[]}]},options:opt()});
+const c4=mk('c4',{type:'bar',data:{labels:[],datasets:[{data:[],backgroundColor:[]}]},options:opt({indexAxis:'y',scales:{x:{beginAtZero:true,max:100,title:{display:true,text:'Dropout rate (%)'},grid:{color:'#EEF1F5'}},y:{grid:{display:false}}}})});
+function update(){
+ const v=view(), n=v.length, dr=rate(v), gr=pct(v.filter(r=>r[7]===2).length,n), en=pct(v.filter(r=>r[7]===1).length,n);
+ const diff=dr-overall, cls=diff>0.05?'up':'down';
+ $('kpis').innerHTML=`<div class="kpi"><div class="l">Students in view</div><div class="v">${n.toLocaleString()}</div><div class="d">of ${R.length.toLocaleString()}</div></div>
+ <div class="kpi"><div class="l">Dropout rate</div><div class="v">${n?fmt(dr):'-'}</div><div class="d ${cls}">${n?(diff>=0?'+':'')+diff.toFixed(1)+' pts vs overall '+fmt(overall):''}</div></div>
+ <div class="kpi"><div class="l">Graduated</div><div class="v">${n?fmt(gr):'-'}</div><div class="d">${v.filter(r=>r[7]===2).length.toLocaleString()} students</div></div>
+ <div class="kpi"><div class="l">Still enrolled</div><div class="v">${n?fmt(en):'-'}</div><div class="d">${v.filter(r=>r[7]===1).length.toLocaleString()} students</div></div>`;
+ const g=(f)=>{const x=v.filter(f);return x.length>=15?+rate(x).toFixed(1):null};
+ const d1=D.s1.map((_,i)=>g(r=>r[5]===i)); c1.data.datasets[0].data=d1; c1.data.datasets[0].backgroundColor=d1.map(x=>x==null?'#ccc':col(x)); c1.update();
+ c2.data.datasets[0].data=[0,1].map(i=>g(r=>r[6]===i&&r[2]===0)); c2.data.datasets[1].data=[0,1].map(i=>g(r=>r[6]===i&&r[2]===1)); c2.update();
+ const d3=D.age.map((_,i)=>g(r=>r[3]===i)); c3.data.datasets[0].data=d3; c3.data.datasets[0].backgroundColor=d3.map(x=>x==null?'#ccc':col(x)); c3.update();
+ const vc=view('c'), rows=D.courses.map((c,i)=>{const x=vc.filter(r=>r[0]===i);return{c,n:x.length,r:x.length>=15?+rate(x).toFixed(1):null}}).filter(o=>o.r!=null).sort((a,b)=>b.r-a.r);
+ c4.data.labels=rows.map(o=>o.c+' (n='+o.n+')'); c4.data.datasets[0].data=rows.map(o=>o.r); c4.data.datasets[0].backgroundColor=rows.map(o=>col(o.r)); c4.update();
+}
+['fCourse','fGender','fSch','fAge','fAtt'].forEach(id=>$(id).addEventListener('change',update)); update();
+
+// static sections
+const gb=D.stage.filter(s=>s.model==='Gradient boosting');
+mk('c5',{type:'bar',data:{labels:['At enrolment','End of semester 1','End of semester 2'],datasets:[{data:gb.map(s=>s.roc_auc),backgroundColor:['#B7C4D1',C.teal,C.navy]}]},
+ options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{min:0.5,max:1,title:{display:true,text:'ROC-AUC'},grid:{color:'#EEF1F5'}},x:{grid:{display:false}}}}});
+const cap=D.capacity;
+mk('c6',{type:'line',data:{labels:[0,...cap.map(c=>c.top_pct_flagged)],datasets:[
+ {label:'Risk model',data:[0,...cap.map(c=>c.capture_rate_pct)],borderColor:C.teal,backgroundColor:C.teal,tension:.25,pointRadius:3},
+ {label:'Random selection',data:[0,...cap.map(c=>c.top_pct_flagged)],borderColor:C.grey,borderDash:[6,4],pointRadius:0}]},
+ options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:true,position:'bottom'},tooltip:{callbacks:{label:c=>' '+c.dataset.label+': '+c.formattedValue+'% of dropouts caught'}}},
+ scales:{y:{beginAtZero:true,max:100,title:{display:true,text:'% of dropouts caught'},grid:{color:'#EEF1F5'}},x:{title:{display:true,text:'% of students contacted (highest risk first)'},grid:{display:false}}}}});
+
+$('fair').innerHTML='<tr><th>Group</th><th>Students</th><th>Flagged</th><th>Recall</th><th>False alarm</th></tr>'+
+ D.fairness.map(f=>`<tr><td>${f.attribute}: ${f.group}</td><td>${f.students}</td><td>${f.flagged_pct}%</td><td>${f.recall_pct}%</td><td>${f.false_alarm_pct}%</td></tr>`).join('');
+$('tiers').textContent=`High ${D.tiers.High}, Medium ${D.tiers.Medium}, Low ${D.tiers.Low} across all 794 active students`;
+$('watch').innerHTML='<tr><th>ID</th><th>Programme</th><th>Risk</th><th>Tier</th><th>Main flags</th></tr>'+
+ D.watch.map(w=>`<tr><td>${w.student_id}</td><td>${w.course}</td><td><div class="bar"><i style="width:${Math.round(w.risk*100)}%"></i></div>${Math.round(w.risk*100)}%</td><td><span class="pill ${w.tier}">${w.tier}</span></td><td>${w.main_flags}</td></tr>`).join('');
+
+// insights, computed from the data so they always match the numbers
+const A=(f)=>rate(R.filter(f)), a0=A(r=>r[5]===0), a3=A(r=>r[5]===3), fs=A(r=>r[6]===1), fo=A(r=>r[6]===0), s1=A(r=>r[2]===1), s0=A(r=>r[2]===0);
+const mat=A(r=>r[3]>=2), you=A(r=>r[3]===0);
+const cap30=D.capacity.find(c=>c.top_pct_flagged===30);
+$('insights').innerHTML=[
+ ['Semester 1 tells the story',`Students who pass <b>no</b> first-semester units drop out ${a0.toFixed(0)}% of the time, versus ${a3.toFixed(0)}% for those who pass all of them.`],
+ ['Money is a red flag',`${fs.toFixed(0)}% of students with overdue fees or debt dropped out, against ${fo.toFixed(0)}% of those with fees in order.`],
+ ['Scholarships are protective',`Scholarship holders drop out ${s1.toFixed(0)}% of the time versus ${s0.toFixed(0)}% for non-holders.`],
+ ['Mature students need more support',`Students aged 25+ drop out ${mat.toFixed(0)}% of the time, against ${you.toFixed(0)}% for those 19 or younger.`],
+ ['Prioritise instead of spreading thin',`Contacting the highest-risk ${cap30.top_pct_flagged}% of students reaches ${cap30.capture_rate_pct}% of future dropouts.`],
+ ['Detect early, act early',`The model is already strong at the end of semester 1 (AUC ${gb[1].roc_auc}), early enough to intervene before semester 2.`]
+].map(([h,t])=>`<div class="ins"><b>${h}</b><br>${t}</div>`).join('');
+</script>
+</body>
+</html>
