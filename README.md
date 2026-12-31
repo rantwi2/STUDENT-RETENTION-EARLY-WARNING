@@ -4,7 +4,7 @@
 An end-to-end analytics project on 4,424 real (anonymised) higher-education students: SQL analysis, a predictive model with a fairness audit,
 a ranked "who to call first" watchlist, and an interactive dashboard.
 
-> **Open the dashboard:** `index.html` (self-contained; enable GitHub Pages to share a live link).
+
 
 ![Semester 1 signal](01_first_semester_signal.png)
 
@@ -63,3 +63,20 @@ Realinho, V., Machado, J., Baptista, L., Martins, M. V. (2021). *Predict Student
 6. **Robustness** - model re-run without fee and debt variables.
 
 ![Capacity curve](05_capacity_curve.png)
+
+## Live Dashboard
+
+Explore the interactive Student Retention Early Warning Dashboard:
+
+[Launch Student Retention Dashboard](https://rantwi2.github.io/student-retention-early-warning/)
+
+## Author
+
+**Richmond Antwi**
+
+Mathematics Educator | Data Analyst | Researcher | Fullstack Developer
+
+- **GitHub:** [rantwi2](https://github.com/rantwi2)
+- **LinkedIn:** [Richmond Antwi](https://www.linkedin.com/in/richmond-antwi-66b1841a4/)
+
+*Using mathematics and data analytics to generate actionable insights and support evidence-based decision-making in education.*
