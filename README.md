@@ -6,7 +6,7 @@ a ranked "who to call first" watchlist, and an interactive dashboard.
 
 > **Open the dashboard:** `dashboard/index.html` (self-contained; enable GitHub Pages to share a live link).
 
-![Semester 1 signal](outputs/figures/01_first_semester_signal.png)
+![Semester 1 signal](01_first_semester_signal.png)
 
 ## Why this project
 Dropout costs students their futures and institutions their funding, yet support teams rarely have the capacity to help everyone.
@@ -62,4 +62,4 @@ Realinho, V., Machado, J., Baptista, L., Martins, M. V. (2021). *Predict Student
 
 6. **Robustness** - model re-run without fee and debt variables.
 
-![Capacity curve](outputs/figures/05_capacity_curve.png)
+![Capacity curve](05_capacity_curve.png)
