@@ -68,7 +68,7 @@ Realinho, V., Machado, J., Baptista, L., Martins, M. V. (2021). *Predict Student
 
 Explore the interactive Student Retention Early Warning Dashboard:
 
-[Launch Student Retention Dashboard]([https://rantwi2.github.io/student-retention-early-warning](https://rantwi2.github.io/STUDENT-RETENTION-EARLY-WARNING/))
+[Launch Student Retention Dashboard](https://rantwi2.github.io/STUDENT-RETENTION-EARLY-WARNING/)
 
 ## Author
 
